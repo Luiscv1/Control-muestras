@@ -1,6 +1,7 @@
 streamlit
 pytesseract
-pillow
+almohada
 pandas
 numpy
 opencv-python-headless
+openpyxl
