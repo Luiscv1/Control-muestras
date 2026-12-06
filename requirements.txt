@@ -1,6 +1,6 @@
 streamlit
 pytesseract
-almohada
+pillow
 pandas
 numpy
 opencv-python-headless
