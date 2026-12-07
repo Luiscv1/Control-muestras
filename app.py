@@ -54,7 +54,7 @@ if uploaded:
     with zipfile.ZipFile(uploaded) as z:
         nombres = z.namelist()
         chat_file = [n for n in nombres if "chat" in n.lower() and n.lower().endswith(".txt")][0]
-        txt = z.read(chat_file[0]).decode("utf-8", errors="ignore").replace("\u200e","").replace("\u202f"," ")
+        txt = z.read(chat_file).decode("utf-8", errors="ignore").replace("\u200e","").replace("\u202f"," ")
         patron = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4}),\s*(\d{1,2}:\d{2})\s*-\s*(.*?):\s*(.*)$")
         mensajes = []
         for linea in txt.splitlines():
